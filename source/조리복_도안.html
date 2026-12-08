@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=block" rel="stylesheet">
+<style>
+  html,body{margin:0;background:#fff}
+  svg{display:block;font-family:'Noto Sans KR',sans-serif}
+</style></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1240" height="1754" viewBox="0 0 1240 1754">
+  <defs>
+    <style>
+      .ln{fill:#fff;stroke:#222;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+      .st{fill:none;stroke:#555;stroke-width:1.2;stroke-dasharray:6 5}
+      .mk{fill:none;stroke:#e00;stroke-width:3;stroke-dasharray:4 5;stroke-linecap:round}
+      .dim{stroke:#e00;stroke-width:2;stroke-dasharray:6 5}
+      .red{fill:#e00}
+      .lbl{font-size:22px;font-weight:700;fill:#222}
+      .sm{font-size:21px;fill:#333}
+      .note{font-size:25px;fill:#222}
+    </style>
+  </defs>
+
+  <!-- header -->
+  <text x="62" y="88" font-size="46" font-weight="900" fill="#111">*청주여상</text>
+  <text x="1180" y="66" font-size="30" font-weight="700" fill="#111" text-anchor="end">외식조리과 조리복 규격</text>
+  <text x="1180" y="100" font-size="20" fill="#555" text-anchor="end">2027학년도 신입생</text>
+  <rect x="0" y="128" width="1240" height="6" fill="#111"/>
+  <rect x="210" y="118" width="1030" height="4" fill="#e3cf3a"/>
+
+  <!-- notes -->
+  <text x="70" y="186" class="note">- 흰색 (T/C)</text>
+  <text x="70" y="222" class="note">- 숨은 단추(히든) 여밈</text>
+  <text x="70" y="258" class="note">- 7부 소매</text>
+
+  <!-- ===== jacket front ===== -->
+  <g id="jacket">
+    <!-- viewer-left sleeve (wearer's right arm) -->
+    <path class="ln" d="M232 372 C200 392 182 430 172 480 L132 690 L236 712 L266 520 Z"/>
+    <!-- viewer-right sleeve (wearer's left arm) -->
+    <path class="ln" d="M608 372 C640 392 658 430 668 480 L708 690 L604 712 L574 520 Z"/>
+    <!-- cuff seams -->
+    <path class="st" d="M140 660 L242 682"/>
+    <path class="st" d="M700 660 L598 682"/>
+    <!-- body -->
+    <path class="ln" d="M232 372 L352 330 C372 352 398 362 420 362 C442 362 468 352 488 330 L608 372
+                        C598 440 586 480 574 520 L586 902 C530 916 476 922 420 922 C364 922 310 916 254 902 L266 520
+                        C254 480 242 440 232 372 Z"/>
+    <!-- stand collar -->
+    <path class="ln" d="M352 330 C356 306 372 296 420 296 C468 296 484 306 488 330 C468 352 442 362 420 362 C398 362 372 352 352 330 Z"/>
+    <path class="ln" d="M352 330 C356 306 372 296 420 296 L420 340 C398 340 372 336 352 330 Z" fill="#fff"/>
+    <path class="st" d="M362 318 C380 310 400 308 420 308 C440 308 460 310 478 318"/>
+    <!-- front overlap edge (wraps to wearer's left) -->
+    <path class="ln" d="M420 340 C410 348 392 358 380 366 L360 900" fill="none"/>
+    <path class="st" d="M392 372 L374 896"/>
+    <!-- hidden buttons (behind placket) -->
+    <g fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="3 3">
+      <circle cx="402" cy="420" r="7"/><circle cx="398" cy="520" r="7"/><circle cx="394" cy="620" r="7"/>
+      <circle cx="390" cy="720" r="7"/><circle cx="386" cy="820" r="7"/>
+    </g>
+    <!-- side / princess seams -->
+    <path class="st" d="M300 400 C292 560 290 740 296 904"/>
+    <path class="st" d="M540 400 C548 560 550 740 544 904"/>
+    <path class="st" d="M262 890 C320 904 520 904 578 890"/>
+  </g>
+
+  <!-- embroidery on the drawing -->
+  <!-- school English name: wearer's left shoulder (viewer right) -->
+  <g transform="translate(462 370) rotate(17)">
+    <text x="4" y="0" font-size="9.5" font-weight="900" fill="#111">CHEONGJU GIRLS</text>
+    <text x="0" y="12" font-size="9.5" font-weight="900" fill="#111">COMMERCIAL HIGH SCHOOL</text>
+    <rect class="mk" x="-10" y="-15" width="150" height="34" rx="6"/>
+  </g>
+  <!-- name: wearer's left chest -->
+  <text x="462" y="480" font-size="20" font-weight="900" fill="#111" letter-spacing="5">홍길동</text>
+  <rect class="mk" x="450" y="454" width="90" height="36" rx="6"/>
+  <!-- logo: wearer's right upper arm (viewer left sleeve) -->
+  <image xlink:href="logo.png" x="170" y="470" width="68" height="68"/>
+  <circle class="mk" cx="204" cy="504" r="44"/>
+
+  <!-- callouts -->
+  <path d="M612 400 L690 330" stroke="#e00" stroke-width="2" fill="none"/>
+  <text x="694" y="328" class="lbl">*학교 영문명 (왼쪽 어깨)</text>
+  <path d="M542 472 L690 520" stroke="#e00" stroke-width="2" fill="none"/>
+  <text x="694" y="528" class="lbl">*이름 (왼쪽 가슴)</text>
+  <path d="M168 530 L96 742" stroke="#e00" stroke-width="2" fill="none"/>
+  <text x="40" y="772" class="lbl">*학교 로고</text>
+  <text x="40" y="800" class="lbl">(오른쪽 팔뚝)</text>
+
+  <!-- ===== embroidery detail panel (right) ===== -->
+  <!-- English name -->
+  <text x="700" y="396" font-size="25" font-weight="900" fill="#111">CHEONGJU GIRLS</text>
+  <text x="700" y="428" font-size="25" font-weight="900" fill="#111">COMMERCIAL HIGH SCHOOL</text>
+  <line class="dim" x1="700" y1="448" x2="1030" y2="448"/>
+  <line x1="700" y1="440" x2="700" y2="456" stroke="#e00" stroke-width="2"/>
+  <line x1="1030" y1="440" x2="1030" y2="456" stroke="#e00" stroke-width="2"/>
+  <text x="865" y="478" font-size="22" font-weight="700" class="red" text-anchor="middle">가로 8cm · 검정색</text>
+
+  <!-- name -->
+  <text x="722" y="590" font-size="40" font-weight="900" fill="#111" letter-spacing="14">홍길동</text>
+  <line class="dim" x1="716" y1="608" x2="882" y2="608"/>
+  <line x1="716" y1="600" x2="716" y2="616" stroke="#e00" stroke-width="2"/>
+  <line x1="882" y1="600" x2="882" y2="616" stroke="#e00" stroke-width="2"/>
+  <text x="900" y="598" font-size="22" font-weight="700" class="red">가로 4cm · 검정색</text>
+
+  <!-- logo big -->
+  <image xlink:href="logo.png" x="900" y="660" width="290" height="290"/>
+  <line class="dim" x1="900" y1="966" x2="1190" y2="966"/>
+  <line x1="900" y1="958" x2="900" y2="974" stroke="#e00" stroke-width="2"/>
+  <line x1="1190" y1="958" x2="1190" y2="974" stroke="#e00" stroke-width="2"/>
+  <text x="1045" y="998" font-size="22" font-weight="700" class="red" text-anchor="middle">가로 8cm</text>
+  <text x="1045" y="1026" font-size="20" class="sm" text-anchor="middle">네이비·백색·연두색</text>
+
+  <!-- ===== accessories ===== -->
+  <!-- navy neck scarf -->
+  <g transform="translate(70 1110)">
+    <path d="M0 40 L300 18 L326 40 L300 62 L0 62 Z" fill="#1f2f5c" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M300 18 L326 40 L300 62" fill="#16224a" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M0 40 L300 40" stroke="#4a5a8a" stroke-width="1.2" stroke-dasharray="6 5"/>
+    <text x="0" y="-12" class="lbl">*목 스카프 - 네이비</text>
+  </g>
+
+  <!-- white waist apron with pocket -->
+  <g transform="translate(470 1060)">
+    <rect x="0" y="0" width="300" height="26" class="ln"/>
+    <path d="M-70 8 L0 8 M300 8 L370 8 M-70 18 L0 18 M300 18 L370 18" stroke="#222" stroke-width="2"/>
+    <path class="ln" d="M14 26 L286 26 L280 250 L20 250 Z"/>
+    <rect x="100" y="70" width="100" height="70" class="ln"/>
+    <path class="st" d="M100 80 L200 80"/>
+    <path class="st" d="M22 238 L278 238"/>
+    <text x="150" y="292" class="lbl" text-anchor="middle">*허리 앞치마 - 흰색</text>
+  </g>
+
+  <!-- khaki-grey bib apron with buckle -->
+  <g transform="translate(930 1060)">
+    <path d="M70 0 C60 -30 190 -30 180 0" fill="none" stroke="#222" stroke-width="2.4"/>
+    <path d="M70 0 L180 0 L186 96 L240 110 L236 270 L14 270 L10 110 L64 96 Z" fill="#8a8b7e" stroke="#222" stroke-width="2.2" stroke-linejoin="round"/>
+    <rect x="62" y="-8" width="18" height="16" fill="#c9a640" stroke="#222" stroke-width="1.5"/>
+    <rect x="170" y="-8" width="18" height="16" fill="#c9a640" stroke="#222" stroke-width="1.5"/>
+    <path d="M10 112 L-20 140 M240 112 L270 140" stroke="#222" stroke-width="2.2"/>
+    <path d="M18 258 L232 258" stroke="#c8c8bc" stroke-width="1.2" stroke-dasharray="6 5"/>
+    <text x="125" y="312" class="lbl" text-anchor="middle">*가슴 앞치마 - 카키그레이</text>
+  </g>
+
+  <!-- ===== summary table ===== -->
+  <g transform="translate(60 1420)">
+    <rect x="0" y="0" width="1120" height="230" rx="26" fill="#fff" stroke="#222" stroke-width="3.5"/>
+    <path d="M0 78 L1120 78" stroke="#222" stroke-width="1.5" stroke-dasharray="4 5"/>
+    <g stroke="#222" stroke-width="1.5" stroke-dasharray="4 5">
+      <path d="M260 0 L260 230"/><path d="M480 0 L480 230"/><path d="M700 0 L700 230"/><path d="M880 0 L880 230"/>
+    </g>
+    <g font-size="28" fill="#111" text-anchor="middle">
+      <text x="130" y="50">상 의</text><text x="370" y="50">허리 앞치마</text><text x="590" y="50">가슴 앞치마</text>
+      <text x="790" y="50">스카프</text><text x="1000" y="50">조리화</text>
+    </g>
+    <g font-size="24" fill="#222" text-anchor="middle">
+      <text x="130" y="130">T/C 흰색</text><text x="130" y="166">7부 / 숨은 단추</text><text x="130" y="202">(1착)</text>
+      <text x="370" y="140">흰색</text><text x="370" y="176">주머니형 (1착)</text>
+      <text x="590" y="140">카키그레이</text><text x="590" y="176">버클형 (1착)</text>
+      <text x="790" y="158">네이비</text>
+      <text x="1000" y="130">검정색</text><text x="1000" y="166">미끄럼 방지·방수</text><text x="1000" y="202">뒤꿈치 덮는 형태</text>
+    </g>
+  </g>
+
+  <text x="620" y="1712" font-size="24" fill="#e00" text-anchor="middle">*자수 위치·색상·크기는 실제 제품과 다소 차이가 있을 수 있습니다.</text>
+</svg>
+</body></html>
