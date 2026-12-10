@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>안2 메뉴판</title>
+<style>
+@page{size:A4;margin:0}
+:root{--g:#1F5A43;--ink:#1D1D1B;--sub:#4F4F4F;--line:#CFCFCF;--tint:#EEF4F0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans CJK KR",sans-serif;color:var(--ink);font-size:10.5pt;line-height:1.5;word-break:keep-all;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:8mm;display:flex;flex-direction:column;overflow:hidden}
+.frame{flex:1;border:1.5px solid var(--g);border-radius:1.5mm;padding:6mm 11mm 5mm;display:flex;flex-direction:column;position:relative}
+.frame:before{content:"";position:absolute;inset:1.4mm;border:.6px solid var(--g);border-radius:.8mm;pointer-events:none}
+.serif{font-family:"Noto Serif CJK KR","NanumMyeongjo",serif}
+.head{text-align:center}
+.head .when{font-size:9.5pt;color:var(--sub)}
+.head h1{font-family:"Noto Serif CJK KR",serif;font-weight:700;color:var(--g);font-size:26pt;letter-spacing:-.05em;line-height:1.2;margin:1.6mm 0 0;white-space:nowrap}
+.head .ev{font-size:10.5pt;font-weight:700}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:2.4mm;margin:4mm 0 0}
+.strip img{width:100%;height:18mm;object-fit:cover;border-radius:1.2mm;display:block}
+.lede{text-align:center;font-size:11pt;margin:2.8mm 8mm 0}
+.lede b{font-weight:900}
+h2{font-family:"Noto Serif CJK KR",serif;font-weight:700;color:var(--g);font-size:14pt;letter-spacing:-.03em;margin:3.4mm 0 1.4mm;display:flex;align-items:center;gap:3mm}
+h2:after{content:"";flex:1;height:1px;background:var(--g)}
+.it{margin-bottom:1.3mm}
+.row{display:flex;align-items:baseline;gap:2mm}
+.row b{font-weight:900;font-size:11.5pt;letter-spacing:-.03em;white-space:nowrap}
+.row i{flex:1;border-bottom:1.5px dotted #8A8A8A;transform:translateY(-1.2mm);min-width:8mm}
+.row s{text-decoration:none;font-weight:900;font-size:11.5pt;white-space:nowrap}
+.row s .n{font-family:"Noto Serif CJK KR",serif;color:var(--g);font-size:15pt;font-weight:700;margin-right:.6mm}
+.d{font-size:10pt;color:var(--sub);line-height:1.4;margin-top:.2mm;max-width:150mm}
+.foot{margin-top:auto;text-align:center;border-top:1.5px solid var(--g);padding-top:2.4mm}
+.foot b{font-family:"Noto Serif CJK KR",serif;display:block;font-size:13pt;font-weight:700;color:var(--g);letter-spacing:-.03em}
+.foot span{font-size:10pt;color:var(--sub)}
+.foot .tel{font-family:"Noto Serif CJK KR",serif;font-weight:700;font-size:17pt;letter-spacing:-.01em;margin-top:1mm}
+.home2{display:grid;grid-template-columns:1fr 1fr;column-gap:9mm;row-gap:2mm}
+.home2 s{font-size:10.5pt;font-weight:700}
+.fn{font-size:8pt;color:var(--sub);line-height:1.4;margin-top:2mm;text-align:center}
+</style></head><body><div class="page"><div class="frame">
+<div class="head">
+ <div class="when"><b style="color:var(--ink)">외식조리과 작품전시회 · 학부모 설명회</b> &nbsp;|&nbsp; 2026. 12. 23.(수) 청주여자상업고등학교</div>
+ <h1>학교에서 배우고, 현장에서 빛나다</h1>
+</div>
+<div class="strip"><img src="assets/08_22772b0f.jpg" style="object-position:50% 45%" alt=""><img src="assets/01_66e3108d.jpg" style="object-position:50% 40%" alt=""><img src="assets/17_8bd31242.jpg" alt=""></div>
+<p class="lede"><b>우리 아이들은 손으로 배웁니다.</b> 흥미 유형 1·2순위에 ‘현실형’이 있는 학생이 79%입니다.¹</p>
+
+<h2>3년 코스</h2>
+<div class="it"><div class="row"><b>1학년</b><i></i><s>기본기를 다지는 해</s></div><div class="d">출결·위생·자기관리, 자격증 방과후, 월드푸드챔피언십 도전</div></div>
+<div class="it"><div class="row"><b>2학년</b><i></i><s>실력을 증명하는 자격증의 해</s></div><div class="d">양식조리·제빵·제과기능사, 코스 과목: 한식 조리 심화 / 바리스타</div></div>
+<div class="it"><div class="row"><b>3학년</b><i></i><s>현장으로 나가는 해</s></div><div class="d">포트폴리오·모의 면접, 2학기 현장실습·채용 연계</div></div>
+
+<h2>졸업 후 두 갈래</h2>
+<div class="it"><div class="row"><b>취업 · 고교 취업연계 장려금</b><i></i><s>최대 <span class="n">500</span>만 원</s></div><div class="d">중소·중견기업 재직 3개월 200만 원 + 12개월 300만 원.²</div></div>
+<div class="it"><div class="row"><b>선취업 후진학</b><i></i><s>3년 이상 재직 시 재직자 전형</s></div><div class="d">먼저 취업하고, 대학은 나중에.</div></div>
+<div class="it"><div class="row"><b>진학 · 18과목 중 2학년 과목 (3학년은 0과목)</b><i></i><s><span class="n">10</span>과목</s></div><div class="d">대학이 보는 국·영·수·사·과 18과목입니다. 2학년이 끝나면 내신이 사실상 정해집니다. 면접 비중이 있는 전형으로도 도전할 수 있습니다.</div></div>
+
+<h2>1기의 첫 결과</h2>
+<div class="it"><div class="row"><b>월드푸드챔피언십 수상</b><i></i><s>금상 <span class="n">2</span> &nbsp;은상 <span class="n">1</span> &nbsp;장려상 <span class="n">1</span></s></div><div class="d">2026 KOREA 월드푸드챔피언십, 10. 31. 서울 aT센터</div></div>
+<div class="it"><div class="row"><b>함께하는 기업 6곳</b><i></i><s>협약 <span class="n">3</span>곳 &nbsp;협력 추진 <span class="n">3</span>곳</s></div><div class="d">협약: 겸하당, 성심당, 뚜쥬르<br>협력 추진: 바누아투, 포이드캐롯, 엔포드호텔 (청주, 대전, 천안, 2026년 11월 기준)</div></div>
+
+<h2>가정에서 함께해 주세요</h2>
+<div class="home2">
+<div class="row"><b>출결</b><i></i><s>무단 결석·지각 없이</s></div>
+<div class="row"><b>체력</b><i></i><s>규칙적인 생활과 체력 관리</s></div>
+<div class="row"><b>인성·태도</b><i></i><s>인사, 시간 약속, 팀워크</s></div>
+<div class="row"><b>자격증 응원</b><i></i><s>시험 기간의 격려와 관심</s></div>
+</div>
+
+<div class="foot"><b>기본을 갖춘 조리인으로, 현장에서 빛나게 하겠습니다</b><span>궁금한 점은 언제든 담임 선생님과 학과로 상담해 주세요</span><div class="tel">외식조리과 010-2397-7439</div></div>
+<div class="fn">¹ 커리어넷 직업흥미·적성검사(2026, 1학년 34명 기준). 진로를 단정하지 않는 참고자료입니다. &nbsp;² 2026년 기준이며 세부 요건은 매년 바뀔 수 있습니다.</div>
+</div></div></body></html>
