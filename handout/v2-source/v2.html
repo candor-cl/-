@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>외식조리과 학부모 안내장 v2</title>
+<style>
+@font-face{font-family:"Mont";src:url(assets/Mont-900.woff2) format("woff2");font-weight:900}
+@page{size:A4;margin:0}
+:root{
+  --ink:#1A1A1A; --sub:#555; --line:#D9D9D9; --tint:#FFF1F8;
+  --pink:#D4007F;      /* 글자용 (흰 바탕 5.1:1) */
+  --hot:#EC0C8C;       /* 선·점 등 그래픽 전용 */
+  --s-body:10.5pt; --s-sub:9.5pt; --s-fn:8pt;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+body{font-family:"Noto Sans CJK KR",sans-serif;color:var(--ink);font-size:var(--s-body);line-height:1.5;word-break:keep-all;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;padding:9mm 13mm 7mm;display:flex;flex-direction:column;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+h1,h2,h3{text-wrap:balance}
+.num{font-family:"Mont","Noto Sans CJK KR",sans-serif;font-weight:900;letter-spacing:-.02em;line-height:1}
+.acc{color:var(--pink)}
+
+/* top row */
+.top{display:flex;justify-content:space-between;align-items:baseline;font-size:var(--s-sub);color:var(--sub);margin-bottom:3mm}
+.top b{font-family:"Mont",sans-serif;font-weight:900;color:var(--ink);font-size:10.5pt;letter-spacing:-.01em}
+.top b i{font-style:normal;color:var(--hot)}
+
+/* hero */
+.photo{display:block;width:100%;object-fit:cover;border-radius:2mm}
+.hero .photo{height:42mm;object-position:50% 46%}
+h1{font-size:26pt;font-weight:900;letter-spacing:-.045em;line-height:1.15;margin-top:3.4mm}
+.lede{font-size:11.5pt;line-height:1.55;margin-top:2mm;max-width:172mm}
+.lede b{font-weight:700}
+
+/* sections */
+section{margin-top:4.2mm}
+h2{font-size:15pt;font-weight:900;letter-spacing:-.035em;line-height:1.25;margin-bottom:2mm}
+h3{font-size:12pt;font-weight:900;letter-spacing:-.03em;line-height:1.3}
+.sub{font-size:var(--s-sub);color:var(--sub);line-height:1.45}
+
+/* two paths: hairline separation, no boxes */
+.paths{display:grid;grid-template-columns:1fr 1fr;column-gap:9mm;position:relative}
+.paths:before{content:"";position:absolute;left:50%;top:1mm;bottom:1mm;width:1px;background:var(--line)}
+.paths .big{display:flex;align-items:baseline;gap:1.6mm;margin:1.2mm 0 1mm}
+.paths .big .num{font-size:32pt;color:var(--pink)}
+.paths .big .u{font-size:13pt;font-weight:900}
+.paths .big .of{font-size:15pt;font-weight:900;color:var(--sub);margin-left:.4mm}
+.paths p{margin-top:1.4mm}
+.paths strong{font-weight:900}
+.rule-top{border-top:1px solid var(--line);padding-top:2mm;margin-top:2.6mm}
+
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(3,1fr);column-gap:7mm;position:relative;padding-top:5mm}
+.tl:before{content:"";position:absolute;left:0;right:0;top:1.6mm;height:2px;background:linear-gradient(90deg,var(--line),var(--hot))}
+.tl>div{position:relative}
+.tl>div:before{content:"";position:absolute;left:0;top:-5mm;width:3.6mm;height:3.6mm;border-radius:50%;background:var(--hot);outline:1.6mm solid #fff}
+.tl .y{font-size:12pt;font-weight:900;color:var(--pink);letter-spacing:-.02em}
+.tl h3{font-size:11.5pt;margin:.2mm 0 1mm}
+.tl ul{list-style:none;font-size:var(--s-body);line-height:1.5}
+
+/* results */
+.res{display:grid;grid-template-columns:1fr 1.25fr;column-gap:9mm;align-items:start}
+.res .tally{display:flex;gap:5mm;align-items:baseline;margin:.8mm 0 .6mm}
+.res .tally span{font-size:11.5pt;font-weight:700}
+.res .tally .num{font-size:21pt;margin-left:1mm;color:var(--ink)}
+
+/* home */
+.home{display:grid;grid-template-columns:repeat(4,1fr);column-gap:5mm}
+.home div{display:grid;grid-template-columns:5mm 1fr;column-gap:2.2mm;align-items:start}
+.home i{display:block;width:5mm;height:5mm;border:1.6px solid var(--ink);border-radius:1mm;margin-top:.7mm}
+.home b{display:block;font-size:11.5pt;font-weight:900;letter-spacing:-.03em;line-height:1.3}
+.home span{display:block;font-size:var(--s-sub);color:var(--sub);line-height:1.4;text-wrap:balance}
+
+/* footer */
+.foot{margin-top:auto;background:var(--ink);color:#fff;border-radius:2.4mm;padding:3mm 6mm;display:flex;justify-content:space-between;align-items:center;gap:6mm}
+.foot b{display:block;font-size:12.5pt;font-weight:900;letter-spacing:-.03em;line-height:1.3}
+.foot span{font-size:var(--s-sub);color:#E2E2E2}
+.foot .tel{text-align:right;flex:none}
+.foot .tel small{display:block;font-size:var(--s-sub);color:#E2E2E2}
+.foot .tel .num{font-size:19pt}
+.fn{font-size:var(--s-fn);color:var(--sub);line-height:1.4;margin-top:2.2mm}
+
+/* page 2 */
+.p2 h1{font-size:24pt;margin-top:2mm}
+.p2 .lede{max-width:none}
+.pts{margin-top:5mm;display:grid;gap:2mm}
+.pts p{font-size:11.5pt;line-height:1.5;padding-left:5mm;position:relative}
+.pts p:before{content:"";position:absolute;left:0;top:2.7mm;width:2.2mm;height:2.2mm;border-radius:50%;background:var(--hot)}
+.pts b{font-weight:900}
+.uni{margin-top:8mm}
+.uni h2{margin-bottom:1.2mm}
+.uni .where{font-size:var(--s-sub);color:var(--sub);margin-bottom:2.4mm}
+table{width:100%;border-collapse:collapse;font-size:10.5pt;line-height:1.5}
+th{font-size:var(--s-sub);text-align:left;font-weight:700;color:var(--sub);padding:0 2.4mm 1.4mm 0;border-bottom:1.5px solid var(--ink)}
+td{padding:2.8mm 2.4mm 2.8mm 0;vertical-align:top;border-bottom:1px solid var(--line)}
+td.n{font-weight:900;white-space:nowrap}
+td.m{white-space:nowrap}
+tr.aim td{background:var(--tint);border-bottom-color:#F3C2DD}
+tr.aim td:first-child{padding-left:2.4mm}
+tr.aim td:last-child{padding-right:2.4mm}
+.tag{display:inline-block;font-size:var(--s-sub);font-weight:900;color:var(--pink);margin-right:1.6mm}
+.note{font-size:var(--s-sub);color:var(--ink);margin-top:2.4mm;line-height:1.5}
+
+body.a .p2, body.a .backnote{display:none!important}
+</style>
+</head>
+<body class="__MODE__">
+
+<!-- ================= PAGE 1 ================= -->
+<div class="page p1">
+  <div class="top"><b>play<i>EAT</i>list Vol.1</b><span>2026. 12. 23.(수) &nbsp;청주여자상업고등학교 외식조리과</span></div>
+
+  <div class="hero">
+    <img class="photo" src="assets/05_8b5059d9.jpg" alt="">
+    <h1>학교에서 배우고, <span class="acc">현장에서 빛나다</span></h1>
+    <p class="lede"><b>우리 아이들은 손으로 배웁니다.</b> 흥미 유형 1·2순위에 ‘현실형’이 있는 학생이 <b>79%</b>입니다.¹ 만들고 몸으로 익히는 일에 강한 아이들입니다.</p>
+  </div>
+
+  <section>
+    <h2>졸업 후, 두 갈래 길이 열려 있습니다</h2>
+    <div class="paths">
+      <div>
+        <h3>취업이라면, 먼저 현장으로</h3>
+        <div class="big"><span class="sub" style="font-size:11pt;color:var(--ink);font-weight:700">최대</span><span class="num">500</span><span class="u">만 원</span></div>
+        <p>고교 취업연계 장려금입니다. 중소·중견기업에 재직 3개월 200만 원, 12개월 300만 원.²</p>
+        <p class="rule-top"><strong>선취업 후진학</strong><br>먼저 취업하고 대학은 나중에. 3년 이상 재직하면 재직자 전형으로 지원할 수 있습니다.</p>
+      </div>
+      <div>
+        <h3>진학이라면, 승부는 2학년 성적</h3>
+        <div class="big"><span class="num">10</span><span class="of">/ 18</span><span class="u" style="margin-left:1.4mm">과목</span></div>
+        <p>대학이 보는 국·영·수·사·과 18과목 중 10과목이 2학년에 있고, 3학년에는 0과목입니다. <strong>2학년이 끝나면 내신이 사실상 정해집니다.</strong></p>
+        <p class="rule-top">내신이 조금 아쉬워도 면접 비중이 있는 전형으로 도전할 수 있습니다.<span class="backnote"> 대학별 전형은 뒷면에 정리했습니다.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>3년, 이렇게 준비합니다</h2>
+    <div class="tl">
+      <div><div class="y">1학년</div><h3>기본기를 다지는 해</h3>
+        <ul><li>출결, 위생, 자기관리</li><li>자격증 방과후</li><li>월드푸드챔피언십 도전</li></ul></div>
+      <div><div class="y">2학년</div><h3>실력을 증명하는 자격증의 해</h3>
+        <ul><li>양식조리, 제빵, 제과기능사</li><li>코스 과목: 한식 조리 심화, 바리스타</li></ul></div>
+      <div><div class="y">3학년</div><h3>현장으로 나가는 해</h3>
+        <ul><li>포트폴리오, 모의 면접</li><li>2학기 현장실습, 채용 연계</li></ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>1기가 만든 첫 결과</h2>
+    <div class="res">
+      <div>
+        <h3>전국 대회에서 수상했습니다</h3>
+        <div class="tally"><span>금상<b class="num"> 2</b></span><span>은상<b class="num"> 1</b></span><span>장려상<b class="num"> 1</b></span></div>
+        <div class="sub">2026 KOREA 월드푸드챔피언십<br>10. 31. 서울 aT센터</div>
+      </div>
+      <div>
+        <h3>6개 기업과 길을 넓히고 있습니다</h3>
+        <div style="margin-top:.8mm"><b>협약 3곳</b> 겸하당, 성심당, 뚜쥬르<br><b>협력 추진 3곳</b> 바누아투, 포이드캐롯, 엔포드호텔</div>
+        <div class="sub">청주, 대전, 천안 · 2026년 11월 기준</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>가정에서 이렇게 함께해 주세요</h2>
+    <div class="home">
+      <div><i></i><p><b>출결</b><span>무단 결석·지각 없이</span></p></div>
+      <div><i></i><p><b>체력</b><span>규칙적인 생활과 체력 관리</span></p></div>
+      <div><i></i><p><b>인성·태도</b><span>인사, 시간 약속, 팀워크</span></p></div>
+      <div><i></i><p><b>자격증 응원</b><span>시험 기간의 격려와 관심</span></p></div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div><b>기본을 갖춘 조리인으로, 현장에서 빛나게 하겠습니다</b><span>궁금한 점은 언제든 담임 선생님과 학과로 상담해 주세요</span></div>
+    <div class="tel"><small>외식조리과</small><div class="num">010-2397-7439</div></div>
+  </footer>
+  <div class="fn">¹ 커리어넷 직업흥미·적성검사(2026, 1학년 34명 기준). 진로를 단정하지 않는 참고자료입니다. &nbsp;² 2026년 기준이며 세부 요건은 매년 바뀔 수 있습니다.</div>
+</div>
+
+<!-- ================= PAGE 2 (대학정보 버전만) ================= -->
+<div class="page p2">
+  <div class="top"><b>play<i>EAT</i>list Vol.1</b><span>학부모 안내장 뒷면</span></div>
+
+  <h1>진학을 준비한다면, <span class="acc">면접이 있는 전형</span>을 노립니다</h1>
+  <p class="lede">우리 1학년이 청주·대전의 조리 학과에 도전할 때 살펴볼 전형입니다. 내신 점수만 보는 전형은 경쟁이 치열하고, 면접 비중이 있는 전형은 내신이 조금 아쉬워도 만회할 수 있습니다.</p>
+
+  <div class="pts">
+    <p><b>승부는 2학년 성적입니다.</b> 대학이 보는 18과목 중 10과목이 2학년에 있습니다.</p>
+    <p><b>한 전형만 믿지 않습니다.</b> 서원대는 세 전형 모두 함께 지원할 수 있고, 다른 조리 학과도 함께 고려합니다.</p>
+  </div>
+
+  <section class="uni">
+    <h2>서원대학교 호텔외식조리학부</h2>
+    <div class="where">청주 · 반영: 상위 8과목 (2학년 통합사회·통합과학 포함)</div>
+    <table>
+      <thead><tr><th>전형</th><th>모집 · 경쟁률</th><th>반영 비율</th><th>이렇게 봅니다</th></tr></thead>
+      <tbody>
+        <tr><td class="n">특성화고 전형</td><td class="m">정원 외 4명 이내</td><td class="m">교과 100</td><td>인원이 매우 적어 이 전형만 믿기 어렵습니다</td></tr>
+        <tr><td class="n">교과 일반</td><td class="m">50명 · 7.6 : 1</td><td class="m">교과 100</td><td>내신 상위권에게 유리합니다</td></tr>
+        <tr class="aim"><td class="n"><span class="tag">노리는 전형</span><br>창의면접 추천</td><td class="m">30명 · 6.0 : 1</td><td class="m">교과 55 : 면접 45</td><td>내신이 조금 아쉬워도 면접으로 만회할 수 있습니다</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="uni">
+    <h2>우송대학교 외식조리대학</h2>
+    <div class="where">대전 · 외식조리전공 기준</div>
+    <table>
+      <thead><tr><th>전형</th><th>모집 · 경쟁률</th><th>반영 비율</th><th>이렇게 봅니다</th></tr></thead>
+      <tbody>
+        <tr><td class="n">특성화고 전형</td><td class="m">최대 10명 · 63명 지원</td><td class="m">교과 100 (12과목)</td><td>최상위권끼리의 경쟁입니다</td></tr>
+        <tr><td class="n">교과중심</td><td class="m">17명 · 13 : 1</td><td class="m">교과 100</td><td>국·영·수 50학점 이상에 가산점이 있고, 우리 교육과정(36학점)은 해당이 없습니다</td></tr>
+        <tr class="aim"><td class="n"><span class="tag">노리는 전형</span><br>교과면접 추천</td><td class="m">37명 · 7.8 : 1</td><td class="m">교과 80 : 면접 20<br>(잘한 6과목)</td><td>면접으로 승부할 수 있습니다</td></tr>
+      </tbody>
+    </table>
+    <p class="note">외식조리·제과제빵 전공은 최상위권 경쟁입니다. 한식, 조리과학 등 다른 조리 학과도 함께 살펴봅니다.</p>
+  </section>
+
+  <footer class="foot">
+    <div><b>기본을 갖춘 조리인으로, 현장에서 빛나게 하겠습니다</b><span>궁금한 점은 언제든 담임 선생님과 학과로 상담해 주세요</span></div>
+    <div class="tel"><small>외식조리과</small><div class="num">010-2397-7439</div></div>
+  </footer>
+  <div class="fn">모집인원: 서원대 2027학년도 요강, 우송대 2026학년도 결과(외식조리전공 기준). 경쟁률: 2026학년도 결과. 우리 1학년은 2029학년도 요강으로 다시 확인합니다.</div>
+</div>
+
+</body>
+</html>
