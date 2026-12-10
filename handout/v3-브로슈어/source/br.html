@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>외식조리과 학부모 브로슈어</title>
+<style>
+@page{size:A4;margin:0}
+:root{--ink:#141414;--sub:#55524E;--line:#D8D4CE;--panel:#161518;--pink:#D4007F;--pinkOnDark:#FF5FB0;--side:14mm}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans CJK KR",sans-serif;color:var(--ink);font-size:10.5pt;line-height:1.55;word-break:keep-all;-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}
+.serif{font-family:"Noto Serif CJK KR",serif}
+.page{width:210mm;height:297mm;display:flex;flex-direction:column;overflow:hidden;position:relative}
+
+/* hero: full bleed */
+.hero{position:relative;height:76mm;flex:none}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,12,.84) 0%,rgba(10,10,12,.76) 38%,rgba(10,10,12,.35) 52%,rgba(10,10,12,0) 62%)}
+.hero .in{position:absolute;z-index:2;left:var(--side);right:var(--side);top:8mm;color:#fff}
+.hero .kick{font-size:9.5pt;color:#F1F1F1;letter-spacing:.01em;padding-right:34mm}
+.hero h1{text-shadow:0 1px 8px rgba(0,0,0,.45);font-family:"Noto Serif CJK KR",serif;font-weight:700;font-size:28pt;line-height:1.2;letter-spacing:-.03em;margin-top:1.6mm}
+.hero h1 span{color:var(--pinkOnDark)}
+.hero .date{position:absolute;z-index:2;right:var(--side);top:8mm;color:#F1F1F1;font-size:9.5pt;text-align:right}
+
+/* intro */
+.intro{padding:4.4mm var(--side) 0}
+.intro h2{font-family:"Noto Serif CJK KR",serif;font-weight:700;font-size:16pt;line-height:1.3;letter-spacing:-.03em}
+.figs{display:grid;grid-template-columns:repeat(3,1fr);column-gap:7mm;margin-top:3mm}
+.fig{border-top:1.5px solid var(--ink);padding-top:2.4mm}
+.fig .n{font-family:"Noto Serif CJK KR",serif;font-weight:700;font-size:23pt;line-height:1;color:var(--pink);letter-spacing:-.02em}
+.fig .n small{font-size:11pt;color:var(--ink);margin-left:.8mm}
+.fig .t{font-size:10pt;line-height:1.45;margin-top:1.6mm}
+
+/* dark panel: full bleed */
+.panel{margin-top:5mm;background:var(--panel);color:#fff;padding:5mm var(--side) 5.4mm}
+.panel h2{font-family:"Noto Serif CJK KR",serif;font-weight:700;font-size:16pt;letter-spacing:-.03em;line-height:1.3}
+.panel .cols{display:grid;grid-template-columns:1fr 1fr;column-gap:12mm;margin-top:3mm;position:relative}
+.panel .cols:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:#3A383E}
+.panel h3{font-size:11.5pt;font-weight:700;color:#fff}
+.panel .big{display:flex;align-items:baseline;gap:1.6mm;margin:1.2mm 0 1mm}
+.panel .big .n{font-family:"Noto Serif CJK KR",serif;font-weight:700;font-size:28pt;line-height:1;color:var(--pinkOnDark)}
+.panel .big .u{font-size:12pt;font-weight:700}
+.panel .big .of{font-family:"Noto Serif CJK KR",serif;font-size:15pt;color:#BDB9C2;font-weight:700}
+.panel p{font-size:10.5pt;color:#E9E7EC;line-height:1.5}
+.panel p+p{margin-top:1.2mm}
+.panel b{color:#fff}
+
+/* roadmap with photos */
+.road{padding:4.4mm var(--side) 0}
+.road h2,.home h2{font-family:"Noto Serif CJK KR",serif;font-weight:700;font-size:16pt;letter-spacing:-.03em;line-height:1.3}
+.yrs{display:grid;grid-template-columns:repeat(3,1fr);column-gap:6mm;margin-top:2.6mm}
+.yrs img{width:100%;height:21mm;object-fit:cover;display:block}
+.yrs .y{display:flex;align-items:baseline;gap:2mm;margin-top:2.4mm}
+.yrs .y .n{font-family:"Noto Serif CJK KR",serif;font-weight:700;font-size:20pt;line-height:1;color:var(--pink)}
+.yrs .y b{font-size:11pt;font-weight:700;letter-spacing:-.02em}
+.yrs p{font-size:10pt;color:var(--sub);line-height:1.45;margin-top:1mm}
+
+/* home + footer */
+.home{padding:4.6mm var(--side) 0;display:grid;grid-template-columns:40mm 1fr;column-gap:4mm;align-items:center}
+.home ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);column-gap:3.4mm}
+.home li{border-left:2px solid var(--pink);padding-left:2.6mm}
+.home li b{display:block;font-size:11pt;font-weight:700;line-height:1.3}
+.home li span{display:block;font-size:9.5pt;color:var(--sub);line-height:1.4;text-wrap:balance}
+.foot{margin-top:auto;padding:3mm var(--side) 6mm}
+.foot .row{border-top:1.5px solid var(--ink);padding-top:3mm;display:flex;justify-content:space-between;align-items:flex-end;gap:8mm}
+.foot .row b{display:block;font-family:"Noto Serif CJK KR",serif;font-weight:700;font-size:13pt;letter-spacing:-.03em}
+.foot .row span{font-size:9.5pt;color:var(--sub)}
+.foot .tel{text-align:right;flex:none}
+.foot .tel small{display:block;font-size:9.5pt;color:var(--sub)}
+.foot .tel div{font-family:"Noto Serif CJK KR",serif;font-weight:700;font-size:19pt;line-height:1.15}
+.fn{font-size:8pt;color:var(--sub);margin-top:1.8mm;line-height:1.4}
+</style></head><body><div class="page">
+
+<header class="hero">
+  <img src="assets/34_8171c5a0.jpg" alt="">
+  <div class="in">
+    <div class="kick">청주여자상업고등학교 외식조리과 &nbsp;|&nbsp; 2026 작품전시회 · 학부모 설명회</div>
+    <h1>학교에서 배우고,<br><span>현장에서 빛나다</span></h1>
+  </div>
+  <div class="date">2026. 12. 23.(수)</div>
+</header>
+
+<section class="intro">
+  <h2>우리 아이들은 손으로 배웁니다</h2>
+  <div class="figs">
+    <div class="fig"><div class="n">79<small>%</small></div><div class="t">흥미 유형 1·2순위에 ‘현실형’이 있는 학생.¹ 몸으로 익히는 일에 강합니다.</div></div>
+    <div class="fig"><div class="n">금상 2</div><div class="t">2026 KOREA 월드푸드챔피언십에서 은상 1, 장려상 1도 받았습니다.</div></div>
+    <div class="fig"><div class="n">6<small>개 기업</small></div><div class="t">협약 3곳(겸하당, 성심당, 뚜쥬르)과 협력 추진 3곳이 함께합니다.</div></div>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>졸업 후, 두 갈래 길이 열려 있습니다</h2>
+  <div class="cols">
+    <div>
+      <h3>취업이라면, 먼저 현장으로</h3>
+      <div class="big"><span class="u">최대</span><span class="n">500</span><span class="u">만 원</span></div>
+      <p>고교 취업연계 장려금입니다. 중소·중견기업 재직 3개월 200만 원 + 12개월 300만 원.²</p>
+      <p><b>선취업 후진학</b> 먼저 취업하고 대학은 나중에. 3년 이상 재직하면 재직자 전형으로 지원할 수 있습니다.</p>
+    </div>
+    <div>
+      <h3>진학이라면, 승부는 2학년 성적</h3>
+      <div class="big"><span class="n">10</span><span class="of">/ 18</span><span class="u">과목</span></div>
+      <p>대학이 보는 국·영·수·사·과 18과목 중 10과목이 2학년, 3학년은 0과목. <b>2학년이 끝나면 내신이 사실상 정해집니다.</b> 면접 비중이 있는 전형으로도 도전할 수 있습니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="road">
+  <h2>3년, 이렇게 준비합니다</h2>
+  <div class="yrs">
+    <div><img src="assets/09_36dda5f5.jpg" style="object-position:50% 40%" alt=""><div class="y"><span class="n">1</span><b>기본기를 다지는 해</b></div><p>출결·위생·자기관리, 자격증 방과후, 월드푸드챔피언십 도전</p></div>
+    <div><img src="assets/25_6abcf593.jpg" style="object-position:50% 45%" alt=""><div class="y"><span class="n">2</span><b>실력을 증명하는 자격증의 해</b></div><p>양식조리·제빵·제과기능사. 코스 과목: 한식 조리 심화, 바리스타</p></div>
+    <div><img src="assets/26_aa8b313f.jpg" style="object-position:50% 50%" alt=""><div class="y"><span class="n">3</span><b>현장으로 나가는 해</b></div><p>포트폴리오·모의 면접, 2학기 현장실습과 채용 연계</p></div>
+  </div>
+</section>
+
+<section class="home">
+  <h2>가정에서<br>함께해 주세요</h2>
+  <ul>
+    <li><b>출결</b><span>무단 결석·지각 없이</span></li>
+    <li><b>체력</b><span>규칙적인 생활과 체력 관리</span></li>
+    <li><b>인성·태도</b><span>인사, 시간 약속, 팀워크</span></li>
+    <li><b>자격증 응원</b><span>시험 기간의 격려와 관심</span></li>
+  </ul>
+</section>
+
+<footer class="foot">
+  <div class="row">
+    <div><b>기본을 갖춘 조리인으로, 현장에서 빛나게 하겠습니다</b><span>궁금한 점은 언제든 담임 선생님과 학과로 상담해 주세요</span></div>
+    <div class="tel"><small>외식조리과</small><div>010-2397-7439</div></div>
+  </div>
+  <div class="fn">¹ 커리어넷 직업흥미·적성검사(2026, 1학년 34명 기준), 진로를 단정하지 않는 참고자료 &nbsp;² 2026년 기준, 세부 요건은 매년 바뀔 수 있음</div>
+</footer>
+</div></body></html>
