@@ -48,3 +48,13 @@ submodule은 연결 시점의 커밋에 고정되어 있습니다. 최신 버전
 ```bash
 git submodule update --remote --depth 1
 ```
+
+## 디자인 자동 점검 (`tools/ppt_design_audit.py`)
+
+`python-pptx` 서브모듈로 완성된 PPT를 점검합니다. 글자 넘침, 11pt 미만 글씨, 색 대비(WCAG 4.5:1, 큰 글씨 3:1), 화면 밖 요소, 사진 해상도(150dpi), 글꼴 통일을 확인합니다.
+
+```bash
+python3 tools/ppt_design_audit.py 학생포트폴리오.pptx
+```
+
+글자 폭 측정에 나눔바른고딕(`fonts-nanum`)을 사용하므로 맑은 고딕과 줄바꿈이 조금 다를 수 있습니다.
