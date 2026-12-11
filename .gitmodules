@@ -1,0 +1,15 @@
+[submodule "opensource/PptxGenJS"]
+	path = opensource/PptxGenJS
+	url = https://github.com/gitbrent/PptxGenJS.git
+[submodule "opensource/python-pptx"]
+	path = opensource/python-pptx
+	url = https://github.com/scanny/python-pptx.git
+[submodule "opensource/marp-cli"]
+	path = opensource/marp-cli
+	url = https://github.com/marp-team/marp-cli.git
+[submodule "opensource/slidev"]
+	path = opensource/slidev
+	url = https://github.com/slidevjs/slidev.git
+[submodule "opensource/Office-PowerPoint-MCP-Server"]
+	path = opensource/Office-PowerPoint-MCP-Server
+	url = https://github.com/GongRzhe/Office-PowerPoint-MCP-Server.git
