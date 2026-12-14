@@ -36,7 +36,7 @@ const KEY = [
 const ONE_PER_PERSON = false;
 
 const NONE = '마음에 들지 않아 고를 수 없음';
-const LIKE = ['찍는다!', '괜찮긴 한데 안 찍음', NONE];
+const LIKE = ['찍을 것 같아요', '괜찮지만 찍진 않을 것 같아요', NONE];
 const GROUPS = ['외식조리과 1학년', '외식조리과 2학년', '외식조리과 3학년', '다른 학과 학생', '선생님'];
 
 function 만들기() {
@@ -45,19 +45,19 @@ function 만들기() {
   const form = FormApp.create('외식조리과 1층 복도 시트지 투표');
   form
     .setDescription(
-      '양식조리실습실 앞 복도 벽에 붙을 디자인 후보 5개야.\n' +
-      '"지나가다 여기서 사진 찍고 싶다" 싶은지만 솔직하게 골라줘.\n' +
-      '다 별로면 "' + NONE + '" 골라도 돼. 익명이고 1분이면 끝!'
+      '양식조리실습실 앞 복도 벽에 붙을 디자인 후보 5개예요.\n' +
+      '"지나가다 여기서 사진 찍고 싶다" 싶은지 솔직하게 골라 주세요.\n' +
+      '다 별로면 "' + NONE + '"을 골라도 괜찮아요. 익명이고 1분이면 끝나요!'
     )
     .setProgressBar(true)
     .setCollectEmail(false)
     .setAllowResponseEdits(false)
     .setShowLinkToRespondAgain(false)
     .setLimitOneResponsePerUser(ONE_PER_PERSON)
-    .setConfirmationMessage('투표 고마워! 결과 보고 진짜 붙일 거 정할게.');
+    .setConfirmationMessage('참여해 주셔서 고마워요! 결과를 보고 실제로 붙일 디자인을 정할게요.');
 
   form.addMultipleChoiceItem()
-    .setTitle('너는?')
+    .setTitle('어느 쪽이세요?')
     .setChoiceValues(GROUPS)
     .setRequired(true);
 
@@ -72,25 +72,25 @@ function 만들기() {
       .setImage(DriveApp.getFileById(id).getBlob())
       .setAlignment(FormApp.Alignment.CENTER);
     form.addMultipleChoiceItem()
-      .setTitle('후보 ' + n + ' — 이 벽 앞에서 사진 찍을 것 같아?')
+      .setTitle('후보 ' + n + ' — 이 벽 앞에서 사진 찍을 것 같나요?')
       .setChoiceValues(LIKE)
       .setRequired(true);
   });
 
   // 최종 1픽
-  form.addPageBreakItem().setTitle('마지막!');
+  form.addPageBreakItem().setTitle('마지막 질문');
   form.addImageItem()
     .setTitle('후보 한눈에 보기')
     .setImage(DriveApp.getFileById(OVERVIEW).getBlob())
     .setAlignment(FormApp.Alignment.CENTER);
   const finalChoices = IMAGES.map(function (_, i) { return '후보 ' + (i + 1); }).concat([NONE]);
   form.addMultipleChoiceItem()
-    .setTitle('딱 하나만 붙일 수 있다면?')
+    .setTitle('딱 하나만 붙인다면 어떤 게 좋을까요?')
     .setChoiceValues(finalChoices)
     .setRequired(true);
   form.addParagraphTextItem()
-    .setTitle('이런 거면 진짜 찍는다! (선택)')
-    .setHelpText('좋아하는 가게, 팝업, 카페, 인스타 계정, 아이디어 아무거나');
+    .setTitle('이런 벽이면 사진 찍고 싶어요 (선택)')
+    .setHelpText('좋아하는 가게, 팝업, 카페, 인스타 계정, 아이디어 무엇이든 적어 주세요');
 
   // 결과 시트
   const ss = SpreadsheetApp.create('외식조리과 1층 시트지 투표 결과');
@@ -103,7 +103,7 @@ function 만들기() {
   const book = SpreadsheetApp.openById(ss.getId());
   const rs = book.getSheets().filter(function (s) { return s.getFormUrl(); })[0] || book.getSheets()[0];
   const R = "'" + rs.getName() + "'!";
-  // 응답 시트 열: A 타임스탬프 | B 너는? | C~G 후보1~5 | H 최종 1픽 | I 자유의견
+  // 응답 시트 열: A 타임스탬프 | B 어느 쪽이세요? | C~G 후보1~5 | H 최종 1픽 | I 자유의견
   const col = function (k) { return R + k + ':' + k; };
   const CAND = ['C', 'D', 'E', 'F', 'G'];
 
