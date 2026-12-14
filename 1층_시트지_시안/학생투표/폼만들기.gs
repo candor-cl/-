@@ -16,17 +16,17 @@ const FOLDER_ID = '1M_OSAosh1F6ktZNMnM5jY0YU_lhgQ1t0';
 // 후보1~5 이미지 (드라이브 파일 ID)
 const IMAGES = [
   '1K1FLtPDEV20uC4AWW3ZX7SsL80APcmUZ',
-  '1o8_OC0_6RPVZEtJE5V_u8y1MM4CYqUFq',
+  '1Ptpirazv93bAIuxMicv4Z1fiYDAiDahz',
   '14xxHmgjcl10mElnAjv1VMCQ7cBnkmXcC',
   '1PBBxYJSry2Cnk1q_ShvSiw5kvXCHqNtA',
   '1h4OkxUuVBacLPo5F1CcUsWJOaTb7ncLq',
 ];
-const OVERVIEW = '1yJAUmt9ad3qQN3CHyFfLm0wKOo--grgm';
+const OVERVIEW = '1JmO04jf73nVHa4J1B0uterXy_TnNm5cP';
 
 // 후보 정체 (학생에겐 안 보임. 결과 시트의 "후보키" 탭에만 기록)
 const KEY = [
   '2안-B 스티커 콜라주',
-  '1안 도트빛 (도트길)',
+  '1안 도트빛 (초기안: 학교에서 배우고 현장에서 빛나다)',
   '2안-A+C 오더티켓 + 포토존',
   '2안-C 포토존',
   '2안-A 오더티켓',
